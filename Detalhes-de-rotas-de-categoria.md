@@ -116,7 +116,7 @@
    - Informações que constaram na resposta
    ```
       {
-      	"msg": "Categoria apagada com sucesso",
+         "msg": "Categoria apagada com sucesso",
          "data": {
             "_id": "<id>",
             "name": "<nome>",
