@@ -67,7 +67,7 @@
       }
    ```
 
-- ### Rota para resgatar uma categoria específica
+- ### Rota para editar uma categoria
    ```
       Método PUT - https://localhost:3000/category/edit/<id_da_categoria>
    ```
