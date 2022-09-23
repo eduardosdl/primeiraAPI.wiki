@@ -1,6 +1,6 @@
 - ### Rota para criação de categoria
    ```
-      Método PUT - https://localhost:3000/category/new
+      Método POST - https://localhost:3000/category/new
    ```
    - Privacidade da rota
    ```
