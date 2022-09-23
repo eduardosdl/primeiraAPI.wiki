@@ -4,7 +4,7 @@
    ```
    - Privacidade da rota
    ```
-      - Acessivel apenas para administradores
+      - Acessível apenas para administradores
    ```
    - Informações que devem ser enviadas
    ```
@@ -28,7 +28,7 @@
    ```
    - Privacidade da rota
    ```
-      - Acessivel apenas para usuários connectados
+      - Acessível apenas para usuários conectados
    ```
    - Informações que constaram na resposta
    ```
@@ -52,7 +52,7 @@
    ```
    - Privacidade da rota
    ```
-      - Acessivel apenas para usuários connectados
+      - Acessível apenas para usuários conectados
    ```
    - Informações que constaram na resposta
    ```
@@ -94,24 +94,24 @@
       }
    ```
 
-- ### Rota para apagar uma caetgoria
+- ### Rota para apagar uma categoria
    ```
       Método DELETE - https://localhost:3000//category/del/<id_da_caetegoria>
    ```
    - Caso tenha livros cadastrados nessa categoria ira acusar o seguinte erro
    ```
       {
-         "msg": "Não é possivel apagar a categoria"
+         "msg": "Não é possível apagar a categoria"
       }
    ```
-   - Se quiser forçar a ação deve ser enviado mais um parametro da seguite forma:
+   - Se quiser forçar a ação deve ser enviado mais um parâmetro da seguinte forma:
    ```
       https://localhost:3000//category/del/<id_da_caetegoria>/?force=true
    ```
-   *ATENÇÃO: Se essa for a opão escolhida os livros serão apagados juntamente com a categoria*
+   *ATENÇÃO: Se essa for a opção escolhida os livros serão apagados juntamente com a categoria*
    - Privacidade da rota
    ```
-      - Acessivel apenas para administradores
+      - Acessível apenas para administradores
    ```
    - Informações que constaram na resposta
    ```
