@@ -106,7 +106,7 @@
    ```
    - Se quiser forçar a ação deve ser enviado mais um parâmetro da seguinte forma:
    ```
-      https://localhost:3000//category/del/<id_da_caetegoria>/?force=true
+      https://localhost:3000/category/del/<id_da_caetegoria>/?force=true
    ```
    *ATENÇÃO: Se essa for a opção escolhida os livros serão apagados juntamente com a categoria*
    - Privacidade da rota
