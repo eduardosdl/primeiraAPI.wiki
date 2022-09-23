@@ -96,7 +96,7 @@
 
 - ### Rota para apagar uma caetgoria
    ```
-      Método PUT - https://localhost:3000//category/del/<id_da_caetegoria>
+      Método DELETE - https://localhost:3000//category/del/<id_da_caetegoria>
    ```
    - Caso tenha livros cadastrados nessa categoria ira acusar o seguinte erro
    ```
